@@ -1,0 +1,110 @@
+{
+  "name": "pdr-user-client",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "start:safe": "EXPO_NO_TYPESCRIPT_SETUP=1 expo start --no-dev --minify",
+    "start:web": "expo start --web",
+    "start:tunnel": "expo start --tunnel",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "eject": "expo eject",
+    "test": "jest",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx --fix",
+    "typecheck": "tsc --noEmit",
+    "clean": "del /s /q node_modules\\.cache 2>nul & rmdir /s /q .expo 2>nul || echo Cache cleared"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "~1.19.3",
+    "@react-native-community/masked-view": "^0.1.11",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/native-stack": "^6.9.17",
+    "@react-navigation/stack": "^6.3.20",
+    "expo": "~49.0.15",
+    "expo-constants": "~14.4.2",
+    "expo-device": "~5.4.0",
+    "expo-font": "~11.4.0",
+    "expo-image": "~1.3.5",
+    "expo-linking": "~5.0.2",
+    "expo-location": "~15.3.0",
+    "expo-notifications": "~0.20.1",
+    "expo-secure-store": "~12.3.1",
+    "expo-status-bar": "~1.6.0",
+    "expo-task-manager": "~11.3.0",
+    "expo-updates": "~0.18.17",
+    "native-base": "^3.4.28",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "^0.72.6",
+    "react-native-gesture-handler": "~2.12.0",
+    "react-native-get-random-values": "~1.9.0",
+    "react-native-maps": "1.7.1",
+    "react-native-reanimated": "~3.3.0",
+    "react-native-safe-area-context": "4.6.3",
+    "react-native-screens": "3.22.0",
+    "react-native-svg": "13.9.0",
+    "react-native-vector-icons": "^10.0.2",
+    "react-native-web": "~0.19.6",
+    "react-query": "^3.39.3",
+    "socket.io-client": "^4.7.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.14",
+    "@types/react-native": "^0.72.5",
+    "@types/uuid": "^9.0.7",
+    "babel-preset-expo": "^9.5.2",
+    "eslint": "^8.49.0",
+    "eslint-config-expo": "^7.0.0",
+    "jest": "^29.2.1",
+    "jest-expo": "~49.0.0",
+    "typescript": "^5.1.3"
+  },
+  "private": true,
+  "expo": {
+    "name": "PDR User Client",
+    "slug": "pdr-user-client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pdr.userclient"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.pdr.userclient"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      "expo-location",
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them with your friends."
+        }
+      ]
+    ]
+  }
+}
